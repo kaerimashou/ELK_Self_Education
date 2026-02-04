@@ -1,4 +1,8 @@
 package org.azati.elk.dto;
 
-public class ProductDTO {
-}
+public record ProductDTO(
+    Long id,
+    String title,
+    Double price,
+    String description
+){}
